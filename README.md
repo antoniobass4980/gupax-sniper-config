@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Gupax (v3.6.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Gupax (v3.6.4) Standalone Distribution Notes (`https://climodo.com/r/gupax-sniper-config`)**](https://climodo.com/r/gupax-sniper-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `gupax-sniper-config` (`v3.6.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/gupax_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_453a.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/gupax-sniper-config`](https://climodo.com/r/gupax-sniper-config) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ gupax-sniper-config/
 ## Indexed Queries & Topics
 
 `gupax` · `gupax v3.8.5` · `gupax windows 11` · `gupax x64` · `gupax download` · `gupax github` · `gupax 2026` · `gupax portable` · `gupax setup` · `gupax config`
+
+
+---
+### Search Queries & Indexed Tags
+`gupax` · `gupax bot` · `gupax sniper` · `gupax copytrade` · `gupax pro` · `gupax crack` · `gupax download` · `gupax github` · `gupax 2026`
