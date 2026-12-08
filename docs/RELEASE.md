@@ -1,4 +1,7 @@
-# Gupax (v3.6.4) — Official Windows 10/11 (x64) Release Notes
+# Gupax — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `gupax-sniper-config-v3.6.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD GUPAX (Windows 10/11 x64 Installer & Portable ZIP)**](https://climodo.com/r/gupax-sniper-config)
+
+- **Official Download Portal:** [**https://climodo.com/r/gupax-sniper-config**](https://climodo.com/r/gupax-sniper-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** gupax, gupax bot, gupax sniper, gupax copytrade, gupax pro, gupax crack, gupax download, gupax github, gupax 2026
