@@ -1,64 +1,24 @@
-# Gupax (v3.6.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Gupax](./assets/hero.svg)
+# Marvel's Spider-Man 2 PC Trainer, Suit Unlocker & Tech Parts (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD MARVEL'S SPIDER-MAN 2 PC TRAINER, SUIT UNLOCKER & TECH PARTS — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/spider-man-2-pc-trainer)
 
-## Live Dashboard Preview (`v3.6.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/spider-man-2-pc-trainer)](https://theabctribe.com/r/spider-man-2-pc-trainer)**
 
-![Gupax Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Gupax (v3.6.4) Standalone Distribution Notes (`https://climodo.com/r/gupax-sniper-config`)**](https://climodo.com/r/gupax-sniper-config)
-
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Gupax` v3.6.4)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `gupax-sniper-config` (`v3.6.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/gupax_sniper_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_453a.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://climodo.com/r/gupax-sniper-config`](https://climodo.com/r/gupax-sniper-config) | Package notes and setup reference |
+**Marvel's Spider-Man 2 PC Trainer, Suit Unlocker & Tech Parts** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/gupax_sniper_config.json`)
-
-```json
-{
-  "package": "gupax-sniper-config",
-  "target": "Gupax",
-  "version": "v3.6.4",
-  "arch": "x86_64",
-  "salt": "453a2b"
-}
-```
-
-## Repository Layout
-
-```text
-gupax-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/gupax_sniper_config.json
-├── src/core_453a.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/spider-man-2-pc-trainer**](https://theabctribe.com/r/spider-man-2-pc-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`gupax` · `gupax v3.8.5` · `gupax windows 11` · `gupax x64` · `gupax download` · `gupax github` · `gupax 2026` · `gupax portable` · `gupax setup` · `gupax config`
-
-
----
 ### Search Queries & Indexed Tags
-`gupax` · `gupax bot` · `gupax sniper` · `gupax copytrade` · `gupax pro` · `gupax crack` · `gupax download` · `gupax github` · `gupax 2026`
+`marvel's spider-man 2 pc trainer, suit unlocker & tech parts cheat` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts cheats` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts trainer` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts hack` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts esp` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts aimbot` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts wallhack` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts mod menu` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts mod` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts script` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts free download` · `marvel's spider-man 2 pc trainer, suit unlocker & tech parts 2026`
